@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8005:8000"
+    environment:
+      DATABASE_URL: sqlite:////data/rental.db
+    volumes:
+      - rental_data:/data
+volumes:
+  rental_data:
