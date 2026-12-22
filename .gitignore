@@ -6,3 +6,5 @@ __pycache__/
 htmlcov/
 *.db
 *.db-*
+allure-results/
+allure-report/

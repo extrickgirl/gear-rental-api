@@ -1,0 +1,1 @@
+{"id":"d146e2477eda839938e50687c57af444.a603bfe324b8d70c27795574e679746f","fullName":"tests.test_api#test_validation","name":"test_validation[GET-/rentals?returned=invalid-None]","status":"passed","testResultsByEnv":{"default":"5bf97524410064ecb6439906947b975b"}}
