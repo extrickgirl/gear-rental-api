@@ -7,5 +7,7 @@ services:
       DATABASE_URL: sqlite:////data/rental.db
     volumes:
       - rental_data:/data
+      - ./allure-results:/app/allure-results
+
 volumes:
   rental_data:
